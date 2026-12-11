@@ -67,10 +67,16 @@ img {
 }
 
 .small-image {
-    max-width: 450px;
+    width: 450px;
+    max-width: 100%;
 }
 
 /* Table styling */
+.table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
 table {
     border-collapse: collapse;
     margin: 15px 0;
